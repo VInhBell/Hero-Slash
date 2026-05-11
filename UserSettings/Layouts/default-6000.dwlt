@@ -118,7 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 1
-  controlID: 109
+  controlID: 95
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -144,7 +144,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 110
+  controlID: 96
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -170,7 +170,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 62
+  controlID: 44
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -196,7 +196,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 52
+  controlID: 45
   draggingID: 0
 --- !u!114 &9
 MonoBehaviour:
@@ -533,7 +533,7 @@ MonoBehaviour:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs: 
       m_LastClickedID: 0
-      m_ExpandedIDs: 0cfbffffd0980000449a0000d89c0000e29c0000
+      m_ExpandedIDs: 86b9ffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1014,7 +1014,7 @@ MonoBehaviour:
       sizeOverridden: 0
     - dockPosition: 0
       containerId: Floating
-      displayed: 1
+      displayed: 0
       id: Scene View/Tilemap Focus
       index: 1
       contents: '{"m_Layout":4,"m_Collapsed":false,"m_Floating":true,"m_FloatingSnapOffset":{"x":-144.80096435546876,"y":-44.001007080078128},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":3,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
@@ -1155,7 +1155,7 @@ MonoBehaviour:
       scrollOffset: 0
     m_OverlaysVisible: 1
   m_WindowGUID: cc27987af1a868c49b0894db9c0f5429
-  m_Gizmos: 0
+  m_Gizmos: 1
   m_OverrideSceneCullingMask: 6917529027641081856
   m_SceneIsLit: 1
   m_SceneLighting: 1
@@ -1165,9 +1165,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0, y: 0, z: 0}
+    m_Target: {x: 0.94288754, y: -2.796707, z: -9.937787}
     speed: 2
-    m_Value: {x: 25.818129, y: 8.5542965, z: 10.799021}
+    m_Value: {x: 0.94288754, y: -2.796707, z: -9.937787}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1217,9 +1217,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 10
+    m_Target: 5.903142
     speed: 2
-    m_Value: 21.550234
+    m_Value: 5.903142
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1319,7 +1319,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 0
+    m_EnableMouseInput: 1
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -1398,7 +1398,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Sprite
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1408,16 +1408,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 51
   m_LastFolders:
-  - Assets/Script
+  - Assets/Sprite
   m_LastFoldersGridSize: 51
-  m_LastProjectPath: D:\Project\Fake FPL
+  m_LastProjectPath: D:\Project\Hero Slash
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 3aa00000
-    m_LastClickedID: 41018
-    m_ExpandedIDs: 
+    scrollPos: {x: 0, y: 24.400024}
+    m_SelectedIDs: 5eb80000
+    m_LastClickedID: 47198
+    m_ExpandedIDs: 00000000e2950000e4950000e6950000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1446,7 +1446,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 
+    m_ExpandedIDs: 00000000e2950000e4950000e6950000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1475,7 +1475,7 @@ MonoBehaviour:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: c6230000c85d0000ea090100b2b1000092b100000cb50000d0b4000018b2000022b200002ec8000030c8000018bd000008bd0000eeb90000eab9000028bd00002cbd0000f6b9000054bd00004cbd000050bd000044bd000048bd0000e8b90000d8c5000090bc0000deb70000c6b7000084bc000066bc000094bc0000a0bc0000acbc0000cab70000e40e01006e0d01006a1c0100ec1b01002e190100981d01004c130100f20c0100f6130100f0ad000080b00000c8b00000b2c200003ab70000a6aa0000bcaa00000aaa00009eaa0000aeaa0000a0b20000fe8f00009cb6000068d40000f0de000042c300009e9000009c900000eea20000eaa2000058b10000f2b00000eab00000d6b00000b6b00000e09a0000ba92000052a50000e6ab000044b300004aac00004eac000058ae0000e29f000062b90000d0990000969a000068910000dc91000044920000489200004c920000509200005492000040920000669400006a9400006e94000072940000769400007a9400006092000064920000389200003c920000689200006c920000969400009a9400009e9400008a95000070920000c6920000ec960000589800005a980000cc990000d4990000d6990000ce990000d89900006eb1000072b1000000b10000b4b00000ceb000007e970000289b00004e9b0000249c0000289c00002c9c0000309c0000909d0000949d0000949e0000969e00009a9e00009e9e0000a29e0000a69e0000deec0000d2ec0000e2ec0000e6ec0000eaec0000d6ec00009aec0000ae9d0000cc920000ba8800008a86000008880000000000008ecc00001c9300002e930000a8930000ee920000c695000098950000d6950000be950000c49a0000ec990000389a0000769a0000189a0000129c0000c09e0000729e0000289e0000f49b000036a40000c0c60000f4c60000e6c60000d0c60000dcc60000bce80000
+    m_ExpandedInstanceIDs: c6230000c85d0000ea090100b2b1000092b100000cb50000d0b4000018b2000022b200002ec8000030c8000018bd000008bd0000eeb90000eab9000028bd00002cbd0000f6b9000054bd00004cbd000050bd000044bd000048bd0000e8b90000d8c5000090bc0000deb70000c6b7000084bc000066bc000094bc0000a0bc0000acbc0000cab70000e40e01006e0d01006a1c0100ec1b01002e190100981d01004c130100f20c0100f6130100f0ad000080b00000c8b00000b2c200003ab70000a6aa0000bcaa00000aaa00009eaa0000aeaa0000a0b20000fe8f00009cb6000068d40000f0de000042c300009e9000009c900000eea20000eaa2000058b10000f2b00000eab00000d6b00000b6b00000e09a0000ba92000052a50000e6ab000044b300004aac00004eac000058ae0000e29f000062b90000d0990000969a000068910000dc91000044920000489200004c920000509200005492000040920000669400006a9400006e94000072940000769400007a9400006092000064920000389200003c920000689200006c920000969400009a9400009e9400008a95000070920000c6920000ec960000589800005a980000cc990000d4990000d6990000ce990000d89900006eb1000072b1000000b10000b4b00000ceb000007e970000289b00004e9b0000249c0000289c00002c9c0000309c0000909d0000949d0000949e0000969e00009a9e00009e9e0000a29e0000a69e0000deec0000d2ec0000e2ec0000e6ec0000eaec0000d6ec00009aec0000ae9d0000cc920000ba8800008a86000008880000000000008ecc00001c9300002e930000a8930000ee920000c695000098950000d6950000be950000c49a0000ec990000389a0000769a0000189a0000129c0000c09e0000729e0000289e0000f49b000036a40000c0c60000f4c60000e6c60000d0c60000dcc60000bce80000ccb60000dcb6000036b700001eb70000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
